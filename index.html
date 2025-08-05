@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danielle's Orientation Schedule</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(45deg, #00b894, #00cec9);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        .cohort-info {
+            background: #f8f9fa;
+            padding: 20px;
+            border-left: 5px solid #00b894;
+            margin-bottom: 20px;
+        }
+        .day-section {
+            margin: 0;
+            border-bottom: 2px solid #e9ecef;
+        }
+        .day-header {
+            background: linear-gradient(90deg, #00b894, #00cec9);
+            color: white;
+            padding: 15px 30px;
+            font-size: 1.5em;
+            font-weight: bold;
+        }
+        .schedule-grid {
+            display: grid;
+            grid-template-columns: 120px 1fr;
+            gap: 0;
+        }
+        .time-slot {
+            background: #f1f3f4;
+            padding: 15px;
+            border-right: 2px solid #e9ecef;
+            border-bottom: 1px solid #e9ecef;
+            font-weight: bold;
+            color: #5f6368;
+        }
+        .activity {
+            padding: 15px;
+            border-bottom: 1px solid #e9ecef;
+            position: relative;
+        }
+        .activity.highlight {
+            background: linear-gradient(90deg, #dff0d8, #c3e6cb);
+            border-left: 4px solid #28a745;
+        }
+        .activity.science-special {
+            background: linear-gradient(90deg, #e1f5fe, #b3e5fc);
+            border-left: 4px solid #0277bd;
+        }
+        .activity-title {
+            font-weight: bold;
+            color: #2d3436;
+            margin-bottom: 5px;
+        }
+        .activity-location {
+            font-size: 0.9em;
+            color: #636e72;
+            font-style: italic;
+        }
+        .science-tip {
+            background: linear-gradient(135deg, #00b894, #00cec9);
+            color: white;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 8px;
+            font-style: italic;
+        }
+        .science-tip::before {
+            content: "🧪 ";
+            font-size: 1.2em;
+        }
+        .breakfast {
+            background: linear-gradient(90deg, #fdcb6e, #e17055);
+            color: white;
+        }
+        .advisory {
+            background: linear-gradient(90deg, #a29bfe, #6c5ce7);
+            color: white;
+        }
+        .experiment-icon {
+            position: absolute;
+            right: 15px;
+            top: 15px;
+            font-size: 1.5em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🧪 Danielle's Scientific Expedition 🔬</h1>
+            <p style="font-size: 1.2em; margin: 10px 0 0 0;">Cohort 3 Leader | Science Department</p>
+        </div>
+
+        <div class="cohort-info">
+            <h3>🧬 Your Cohort 3 Lab Team:</h3>
+            <p><strong>Teaching Partner:</strong> Russell</p>
+            <p><strong>Room:</strong> Shuri (Your laboratory base!)</p>
+            <p><strong>Students:</strong> 10th & 11th graders (Your upperclassmen researchers!)</p>
+            <p><strong>Your Superpower:</strong> Turning everyday activities into scientific discoveries - like a hypothesis-testing adventure! 🔬⚗️</p>
+        </div>
+
+        <div class="day-section">
+            <div class="day-header">🌟 WEDNESDAY, August 6th - "Hypothesis Day"</div>
+            <div class="schedule-grid">
+                <div class="time-slot">8:25-8:30</div>
+                <div class="activity breakfast">
+                    <div class="activity-title">Breakfast</div>
+                    <div class="activity-location">All cohorts together - Fuel for scientific thinking!</div>
+                </div>
+
+                <div class="time-slot">8:45-9:00</div>
+                <div class="activity advisory">
+                    <div class="activity-title">Advisory Time</div>
+                    <div class="activity-location">Shuri Room - Form your research team bonds</div>
+                </div>
+
+                <div class="time-slot">9:00-9:40</div>
+                <div class="activity science-special">
+                    <div class="activity-title">📚 Graduation Requirements</div>
+                    <div class="activity-location">CBA 100 - Led by Herbers</div>
+                    <div class="experiment-icon">📊</div>
+                </div>
+
+                <div class="time-slot">9:40-10:20</div>
+                <div class="activity highlight">
+                    <div class="activity-title">🥚 Egg Drop Challenge</div>
+                    <div class="activity-location">Social Hall - Led by Raven (PHYSICS IN ACTION!)</div>
+                    <div class="experiment-icon">🎯</div>
+                </div>
+
+                <div class="time-slot">10:20-11:00</div>
+                <div class="activity highlight">
+                    <div class="activity-title">📝 Letters & Lists</div>
+                    <div class="activity-location">Social Hall - Advisor-led reflection</div>
+                    <div class="experiment-icon">🎯</div>
+                </div>
+
+                <div class="time-slot">11:10-11:50</div>
+                <div class="activity science-special">
+                    <div class="activity-title">✈️ Paper Airplane Challenge</div>
+                    <div class="activity-location">Flight Room - Led by Stevens (AERODYNAMICS!)</div>
+                    <div class="experiment-icon">🚀</div>
+                </div>
+            </div>
+
+            <div class="science-tip">
+                <strong>Scientific Method in Action:</strong> Wednesday is perfect for introducing observation and hypothesis formation. The Egg Drop = gravity & impact forces, Paper Airplanes = aerodynamics & design variables!
+            </div>
+        </div>
+
+        <div class="day-section">
+            <div class="day-header">⚡ THURSDAY, August 7th - "Experimentation Day"</div>
+            <div class="schedule-grid">
+                <div class="time-slot">8:25-8:30</div>
+                <div class="activity breakfast">
+                    <div class="activity-title">Breakfast</div>
+                    <div class="activity-location">All cohorts together</div>
+                </div>
+
+                <div class="time-slot">8:45-9:00</div>
+                <div class="activity advisory">
+                    <div class="activity-title">Advisory Time</div>
+                    <div class="activity-location">Shuri Room</div>
+                </div>
+
+                <div class="time-slot">9:00-9:40</div>
+                <div class="activity highlight">
+                    <div class="activity-title">🗺️ Rooted Scavenger Hunt</div>
+                    <div class="activity-location">Facility-wide exploration - Data collection!</div>
+                    <div class="experiment-icon">🔍</div>
+                </div>
+
+                <div class="time-slot">9:40-10:20</div>
+                <div class="activity science-special">
+                    <div class="activity-title">🏛️ JB/TT Culture Session</div>
+                    <div class="activity-location">Social Hall - School ecosystem study</div>
+                    <div class="experiment-icon">🌱</div>
+                </div>
+
+                <div class="time-slot">10:20-11:00</div>
+                <div class="activity highlight">
+                    <div class="activity-title">💎 Binary Bracelets</div>
+                    <div class="activity-location">Serena Room - Led by Stevens (CODING CHEMISTRY!)</div>
+                    <div class="experiment-icon">💻</div>
+                </div>
+
+                <div class="time-slot">11:10-11:50</div>
+                <div class="activity science-special">
+                    <div class="activity-title">🏗️ Tower Challenge</div>
+                    <div class="activity-location">Social Hall - Led by Casino (STRUCTURAL ENGINEERING!)</div>
+                    <div class="experiment-icon">⚖️</div>
+                </div>
+            </div>
+
+            <div class="science-tip">
+                <strong>Applied Sciences:</strong> Thursday = hands-on experimentation! Scavenger Hunt = data collection, Tower Challenge = engineering principles, Binary Bracelets = mathematical patterns in nature!
+            </div>
+        </div>
+
+        <div class="day-section">
+            <div class="day-header">🚀 FRIDAY, August 8th - "Analysis & Conclusion Day"</div>
+            <div class="schedule-grid">
+                <div class="time-slot">8:25-8:30</div>
+                <div class="activity breakfast">
+                    <div class="activity-title">Breakfast</div>
+                    <div class="activity-location">All cohorts together</div>
+                </div>
+
+                <div class="time-slot">8:45-9:00</div>
+                <div class="activity advisory">
+                    <div class="activity-title">Advisory Time</div>
+                    <div class="activity-location">Shuri Room</div>
+                </div>
+
+                <div class="time-slot">9:00-9:40</div>
+                <div class="activity highlight">
+                    <div class="activity-title">🎯 New Connection BINGO</div>
+                    <div class="activity-location">Social networking - Social science in action!</div>
+                    <div class="experiment-icon">🧠</div>
+                </div>
+
+                <div class="time-slot">9:40-10:20</div>
+                <div class="activity science-special">
+                    <div class="activity-title">🎯 Rooted's Mission, Vision & Promise</div>
+                    <div class="activity-location">Social Hall - Led by Karp (Systems thinking!)</div>
+                    <div class="experiment-icon">🌟</div>
+                </div>
+
+                <div class="time-slot">10:20-11:00</div>
+                <div class="activity highlight">
+                    <div class="activity-title">💻 Digital Portfolio Session</div>
+                    <div class="activity-location">Flight Room - Led by Herbers (Data organization!)</div>
+                    <div class="experiment-icon">📊</div>
+                </div>
+
+                <div class="time-slot">11:10-11:50</div>
+                <div class="activity highlight">
+                    <div class="activity-title">🎮 Video Games Session</div>
+                    <div class="activity-location">Butterfly Room - Technology & psychology!</div>
+                    <div class="experiment-icon">🧪</div>
+                </div>
+            </div>
+
+            <div class="science-tip">
+                <strong>Scientific Reflection:</strong> Friday = analyzing results and drawing conclusions! Digital Portfolio = data documentation, Mission/Vision = understanding larger systems and patterns.
+            </div>
+        </div>
+
+        <div style="background: #f8f9fa; padding: 20px; margin-top: 20px;">
+            <h3>🔬 Your Scientific Orientation Toolkit:</h3>
+            <ul style="list-style: none; padding: 0;">
+                <li>🧪 <strong>Physics Applications:</strong> Egg drops, paper airplanes, tower building = real-world physics!</li>
+                <li>⚗️ <strong>Data Collection:</strong> Scavenger hunts and networking = observational research skills</li>
+                <li>🔬 <strong>Hypothesis Testing:</strong> Every challenge becomes a mini-experiment</li>
+                <li>🧬 <strong>Systems Thinking:</strong> Help 10th & 11th graders see connections between activities</li>
+                <li>📊 <strong>Scientific Method:</strong> Observe → Hypothesize → Test → Analyze → Conclude</li>
+            </ul>
+        </div>
+
+        <div style="background: linear-gradient(135deg, #00b894, #00cec9); color: white; padding: 20px; margin-top: 20px; border-radius: 10px;">
+            <h3>🌟 Science Teacher's Orientation Superpowers:</h3>
+            <p><strong>Turn every activity into a learning lab!</strong> You're not just facilitating activities - you're demonstrating how science applies to everything. Your 10th & 11th graders are at the perfect age to appreciate these connections!</p>
+            <p><em>"In science, there are no wrong answers, only unexpected results waiting to be understood." - Perfect mindset for orientation challenges!</em></p>
+        </div>
+    </div>
+</body>
+</html>
